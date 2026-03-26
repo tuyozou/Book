@@ -50,6 +50,22 @@ function saveBorrows(borrows) {
   return writeJSON('borrows.json', borrows);
 }
 
+function getRatings() {
+  return readJSON('ratings.json');
+}
+
+function saveRatings(ratings) {
+  return writeJSON('ratings.json', ratings);
+}
+
+function getComments() {
+  return readJSON('comments.json');
+}
+
+function saveComments(comments) {
+  return writeJSON('comments.json', comments);
+}
+
 module.exports = {
   readJSON,
   writeJSON,
@@ -58,5 +74,9 @@ module.exports = {
   getBooks,
   saveBooks,
   getBorrows,
-  saveBorrows
+  saveBorrows,
+  getRatings,
+  saveRatings,
+  getComments,
+  saveComments
 };

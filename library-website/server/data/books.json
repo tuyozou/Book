@@ -3,6 +3,9 @@
     "id": "b001",
     "title": "三体",
     "author": "刘慈欣",
+    "cover": "https://img2.doubanio.com/view/subject/l/public/s2768378.jpg",
+    "publishDate": "2008-01-01",
+    "description": "《三体》是刘慈欣创作的系列长篇科幻小说，由《三体》《三体Ⅱ·黑暗森林》《三体Ⅲ·死神永生》组成，讲述了地球人类文明和三体文明的信息交流、生死搏杀及两个文明在宇宙中的兴衰历程。作品对人类历史、物理学、天文学、社会学及哲学等均有涉及，从科幻的角度对人性进行了深入探讨，被誉为中国科幻文学的里程碑之作。",
     "totalStock": 5,
     "availableStock": 5
   },
@@ -10,13 +13,19 @@
     "id": "b002",
     "title": "百年孤独",
     "author": "加西亚·马尔克斯",
+    "cover": "https://img2.doubanio.com/view/subject/l/public/s6384944.jpg",
+    "publishDate": "1967-05-30",
+    "description": "《百年孤独》是哥伦比亚作家加西亚·马尔克斯的代表作，也是拉丁美洲魔幻现实主义文学的代表作。作品描写了布恩迪亚家族七代人的传奇故事，以及加勒比海沿岸小镇马孔多的百年兴衰，反映了拉丁美洲一个世纪以来风云变幻的历史。作品融入神话传说、民间故事、宗教典故等因素，巧妙地糅合了现实与虚幻。",
     "totalStock": 3,
-    "availableStock": 2
+    "availableStock": 3
   },
   {
     "id": "b003",
     "title": "活着",
     "author": "余华",
+    "cover": "https://img2.doubanio.com/view/subject/l/public/s29053580.jpg",
+    "publishDate": "1993-01-01",
+    "description": "《活着》讲述了农村人福贵悲惨的人生遭遇。福贵本是个阔少爷，可他嗜赌如命，终于赌光了家业，一贫如洗。他的父亲被他活活气死，母亲则在穷困中患了重病。福贵前去求药，却在途中被抓去当壮丁。经过几番波折回到家里，才知道母亲早已去世，妻子家珍含辛茹苦地养大两个儿女。此后更加悲惨的命运一次又一次降临到福贵身上。",
     "totalStock": 2,
     "availableStock": 2
   },
@@ -24,13 +33,19 @@
     "id": "b004",
     "title": "围城",
     "author": "钱钟书",
+    "cover": "https://img2.doubanio.com/view/subject/l/public/s1070222.jpg",
+    "publishDate": "1947-01-01",
+    "description": "《围城》是钱钟书所著的长篇讽刺小说，被誉为「新儒林外史」。小说以留学归来的方鸿渐为主人公，描写了抗战初期知识分子的群相。方鸿渐在感情和事业上屡屡碰壁，作品以方鸿渐的生活道路为主线，反映了那个时代某些知识分子的彷徨和空虚。「围城」取自书中才女苏文纨的一句话：城中的人想出去，城外的人想冲进来。",
     "totalStock": 3,
-    "availableStock": 1
+    "availableStock": 3
   },
   {
     "id": "b005",
     "title": "红楼梦",
     "author": "曹雪芹",
+    "cover": "https://img2.doubanio.com/view/subject/l/public/s1070959.jpg",
+    "publishDate": "1791-01-01",
+    "description": "《红楼梦》是中国古代章回体长篇小说，中国古典四大名著之首。小说以贾、史、王、薛四大家族的兴衰为背景，以富贵公子贾宝玉为视角，以贾宝玉与林黛玉、薛宝钗的爱情婚姻悲剧为主线，描绘了一批举止见识出于须眉之上的闺阁佳人的人生百态，展现了真正的人性美和悲剧美，是一部从各个角度展现中国古代社会百态的史诗性著作。",
     "totalStock": 4,
     "availableStock": 4
   },
@@ -38,6 +53,9 @@
     "id": "b006",
     "title": "1984",
     "author": "乔治·奥威尔",
+    "cover": "https://img2.doubanio.com/view/subject/l/public/s4371408.jpg",
+    "publishDate": "1949-06-08",
+    "description": "《1984》是英国作家乔治·奥威尔创作的一部反乌托邦小说，出版于1949年。小说刻画了一个令人窒息的恐怖世界，在假想的未来社会中，独裁者以追逐权力为最终目标，人性被强权彻底扼杀，自由被彻底剥夺，思想受到严酷钳制，人民的生活陷入了极度贫困。作品中的「老大哥」「双重思想」「新话」等词汇已收入权威的英语词典。",
     "totalStock": 2,
     "availableStock": 2
   }

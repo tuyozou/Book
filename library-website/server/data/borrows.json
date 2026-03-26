@@ -7,7 +7,7 @@
     "bookTitle": "围城",
     "bookAuthor": "钱钟书",
     "borrowedAt": "2026-03-26T02:55:03.488Z",
-    "returnedAt": null
+    "returnedAt": "2026-03-26T03:10:51.256Z"
   },
   {
     "id": "3a7317b9-40ea-4634-88ac-aee2a41c04a2",
@@ -37,6 +37,16 @@
     "bookTitle": "围城",
     "bookAuthor": "钱钟书",
     "borrowedAt": "2026-03-26T02:55:26.884Z",
+    "returnedAt": null
+  },
+  {
+    "id": "6760f758-7121-4063-9dc8-945db00af79c",
+    "userId": "2b077ef9-da32-4091-a503-dd6db4f2a669",
+    "username": "tuyo3",
+    "bookId": "b004",
+    "bookTitle": "围城",
+    "bookAuthor": "钱钟书",
+    "borrowedAt": "2026-03-26T03:10:06.575Z",
     "returnedAt": null
   }
 ]

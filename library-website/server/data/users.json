@@ -16,5 +16,29 @@
     "username": "tuyo2",
     "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
     "createdAt": "2026-03-26T02:55:42.027Z"
+  },
+  {
+    "id": "2b077ef9-da32-4091-a503-dd6db4f2a669",
+    "username": "tuyo3",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-03-26T03:10:03.086Z"
+  },
+  {
+    "id": "aab4945e-a3ff-4985-8e5b-32a7832be145",
+    "username": "tuyo5",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-03-26T03:49:30.477Z"
+  },
+  {
+    "id": "2054145f-52d1-42c3-8416-aa45ebb2bb17",
+    "username": "tuyo6",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-03-26T03:51:15.608Z"
+  },
+  {
+    "id": "dc40835d-bc24-410b-86e1-25269c6ff823",
+    "username": "testuser123",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-03-26T03:51:53.710Z"
   }
 ]

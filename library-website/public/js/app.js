@@ -115,7 +115,7 @@ async function loadBooks() {
       return `
         <div class="book-card">
           <div class="book-info">
-            <div class="book-title">${book.title}</div>
+            <a href="book.html?id=${book.id}" class="book-title-link">${book.title}</a>
             <div class="book-author">作者：${book.author}</div>
             <div class="book-stock ${stockClass}">
               库存：${book.availableStock}/${book.totalStock} ${stockText}

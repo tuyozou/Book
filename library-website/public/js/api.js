@@ -71,5 +71,31 @@ const API = {
     return this.request('/api/auth/logout', {
       method: 'POST'
     });
+  },
+  
+  // Get single book details
+  async getBookDetail(bookId) {
+    return this.request(`/api/books/${bookId}`);
+  },
+  
+  // Rate a book
+  async rateBook(bookId, score) {
+    return this.request(`/api/books/${bookId}/rate`, {
+      method: 'POST',
+      body: JSON.stringify({ score })
+    });
+  },
+  
+  // Get comments for a book
+  async getComments(bookId) {
+    return this.request(`/api/books/${bookId}/comments`);
+  },
+  
+  // Add a comment to a book
+  async addComment(bookId, content) {
+    return this.request(`/api/books/${bookId}/comment`, {
+      method: 'POST',
+      body: JSON.stringify({ content })
+    });
   }
 };

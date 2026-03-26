@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>书本详情 - 借书网站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="header-title">借书网站</h1>
+      <div class="header-user">
+        <span>欢迎, <span id="username"></span></span>
+        <button class="logout-btn" id="logoutBtn">登出</button>
+      </div>
+    </header>
+    
+    <!-- Main content -->
+    <div class="detail-container">
+      <!-- Back link -->
+      <a href="index.html" class="back-link">← 返回书本列表</a>
+      
+      <!-- Book info card -->
+      <div class="book-detail-card" id="bookDetail">
+        <div class="loading">加载中...</div>
+      </div>
+      
+      <!-- Description section -->
+      <div class="section" id="descriptionSection" style="display: none;">
+        <h3 class="section-header">简介</h3>
+        <p class="book-description" id="bookDescription"></p>
+      </div>
+      
+      <!-- My rating section -->
+      <div class="section" id="ratingSection" style="display: none;">
+        <h3 class="section-header">我的评分</h3>
+        <div class="my-rating">
+          <div class="star-rating" id="myStarRating">
+            <span class="star" data-value="1">☆</span>
+            <span class="star" data-value="2">☆</span>
+            <span class="star" data-value="3">☆</span>
+            <span class="star" data-value="4">☆</span>
+            <span class="star" data-value="5">☆</span>
+          </div>
+          <span class="rating-hint" id="ratingHint">点击星星评分</span>
+        </div>
+      </div>
+      
+      <!-- Comments section -->
+      <div class="section" id="commentsSection" style="display: none;">
+        <h3 class="section-header">留言 (<span id="commentCount">0</span>条)</h3>
+        
+        <!-- Comment form -->
+        <div class="comment-form">
+          <textarea id="commentInput" placeholder="输入你的留言..." maxlength="500"></textarea>
+          <button class="btn btn-primary" id="submitComment">发送</button>
+        </div>
+        
+        <!-- Comments list -->
+        <div class="comments-list" id="commentsList">
+          <div class="empty-state">暂无留言</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="js/api.js"></script>
+  <script src="js/book.js"></script>
+</body>
+</html>
