@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "a4c9dcb0-bf3f-4e35-a618-7359e5e33e19",
+    "userId": "3db9db88-8d7f-4b11-a34e-3a8635ff27db",
+    "username": "tuyo",
+    "bookId": "b004",
+    "bookTitle": "围城",
+    "bookAuthor": "钱钟书",
+    "borrowedAt": "2026-03-26T02:55:03.488Z",
+    "returnedAt": null
+  },
+  {
+    "id": "3a7317b9-40ea-4634-88ac-aee2a41c04a2",
+    "userId": "3ed55191-b110-440e-a3d8-4c04ff3e91e8",
+    "username": "tuyo1",
+    "bookId": "b002",
+    "bookTitle": "百年孤独",
+    "bookAuthor": "加西亚·马尔克斯",
+    "borrowedAt": "2026-03-26T02:55:24.212Z",
+    "returnedAt": null
+  },
+  {
+    "id": "a2579f3d-9801-4cc8-93db-ea6faca5fec8",
+    "userId": "3ed55191-b110-440e-a3d8-4c04ff3e91e8",
+    "username": "tuyo1",
+    "bookId": "b003",
+    "bookTitle": "活着",
+    "bookAuthor": "余华",
+    "borrowedAt": "2026-03-26T02:55:25.267Z",
+    "returnedAt": "2026-03-26T02:55:31.132Z"
+  },
+  {
+    "id": "21b69d8d-143f-4c31-bb0b-25434cc4f3f0",
+    "userId": "3ed55191-b110-440e-a3d8-4c04ff3e91e8",
+    "username": "tuyo1",
+    "bookId": "b004",
+    "bookTitle": "围城",
+    "bookAuthor": "钱钟书",
+    "borrowedAt": "2026-03-26T02:55:26.884Z",
+    "returnedAt": null
+  }
+]

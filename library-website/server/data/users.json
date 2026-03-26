@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "3db9db88-8d7f-4b11-a34e-3a8635ff27db",
+    "username": "tuyo",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-03-26T02:54:46.029Z"
+  },
+  {
+    "id": "3ed55191-b110-440e-a3d8-4c04ff3e91e8",
+    "username": "tuyo1",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-03-26T02:55:12.237Z"
+  },
+  {
+    "id": "69f2fc74-3475-4950-8ffa-94de4f38366e",
+    "username": "tuyo2",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-03-26T02:55:42.027Z"
+  }
+]
