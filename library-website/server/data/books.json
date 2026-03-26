@@ -1,0 +1,44 @@
+[
+  {
+    "id": "b001",
+    "title": "三体",
+    "author": "刘慈欣",
+    "totalStock": 5,
+    "availableStock": 5
+  },
+  {
+    "id": "b002",
+    "title": "百年孤独",
+    "author": "加西亚·马尔克斯",
+    "totalStock": 3,
+    "availableStock": 3
+  },
+  {
+    "id": "b003",
+    "title": "活着",
+    "author": "余华",
+    "totalStock": 2,
+    "availableStock": 2
+  },
+  {
+    "id": "b004",
+    "title": "围城",
+    "author": "钱钟书",
+    "totalStock": 3,
+    "availableStock": 3
+  },
+  {
+    "id": "b005",
+    "title": "红楼梦",
+    "author": "曹雪芹",
+    "totalStock": 4,
+    "availableStock": 4
+  },
+  {
+    "id": "b006",
+    "title": "1984",
+    "author": "乔治·奥威尔",
+    "totalStock": 2,
+    "availableStock": 2
+  }
+]

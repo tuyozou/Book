@@ -1,0 +1,19 @@
+{
+  "name": "library-website",
+  "version": "1.0.0",
+  "description": "A simple book lending website",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": ["library", "books", "lending"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0",
+    "jsonwebtoken": "^9.0.0"
+  }
+}

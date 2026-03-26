@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>借书网站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="header-title">借书网站</h1>
+      <div class="header-user">
+        <span>欢迎, <span id="username"></span></span>
+        <button class="logout-btn" id="logoutBtn">登出</button>
+      </div>
+    </header>
+    
+    <!-- Main content -->
+    <div class="tabs-container">
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab active" data-tab="all-books">所有书本</button>
+        <button class="tab" data-tab="my-borrows">我的借书</button>
+      </div>
+      
+      <!-- Tab content: All books -->
+      <div class="tab-content active" id="all-books">
+        <div class="book-list" id="bookList">
+          <div class="loading">加载中...</div>
+        </div>
+      </div>
+      
+      <!-- Tab content: My borrows -->
+      <div class="tab-content" id="my-borrows">
+        <div id="myBorrowsContent">
+          <div class="loading">加载中...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
